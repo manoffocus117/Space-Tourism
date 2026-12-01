@@ -2,8 +2,8 @@ import Image from "next/image";
 
 const Home = () => {
       return (
-            <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-                  <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+            <main className="flex flex-col flex-1 items-center justify-center">
+                  <div className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start">
                         <Image
                               className="dark:invert h-5 w-25"
                               src="/next.svg"
@@ -13,26 +13,26 @@ const Home = () => {
                               priority
                         />
                         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-                              <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
+                              <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight">
                                     To get started, edit the{" "}
-                                    <code className="rounded bg-black/6 px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/8">
+                                    <code className="rounded bg-black/6 px-1.5 py-0.5 font-mono text-[0.9em]">
                                           page.js
                                     </code>{" "}
                                     file.
                               </h1>
-                              <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
+                              <p className="max-w-md text-lg leading-8">
                                     Looking for a starting point or more
                                     instructions? Head over to{" "}
                                     <a
                                           href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-                                          className="font-medium text-zinc-950 dark:text-zinc-50"
+                                          className="font-medium"
                                     >
                                           Templates
                                     </a>{" "}
                                     or the{" "}
                                     <a
                                           href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-                                          className="font-medium text-zinc-950 dark:text-zinc-50"
+                                          className="font-medium"
                                     >
                                           Learning
                                     </a>{" "}
@@ -64,8 +64,15 @@ const Home = () => {
                                     Documentation
                               </a>
                         </div>
-                  </main>
-            </div>
+                  </div>
+                  <h1 className="heading-one">The dream</h1>
+                  <h1 className="heading-two">The dream</h1>
+                  <h1 className="heading-three">The dream</h1>
+                  <h1 className="subheading-one">The dream</h1>
+                  <h1 className="subheading-two">The dream</h1>
+                  <h1 className="nav-text">The dream</h1>
+                  <h1 className="body-text">The dream</h1>
+            </main>
       );
 };
 

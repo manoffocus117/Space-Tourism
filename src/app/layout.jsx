@@ -1,16 +1,16 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Barlow_Condensed, Bellefair } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const geistSans = Geist({
-      variable: "--font-geist-sans",
-      subsets: ["latin"],
+const bellefair = Bellefair({
+      variable: "--font-bellefair",
+      weight: ["400"],
 });
 
-const geistMono = Geist_Mono({
-      variable: "--font-geist-mono",
-      subsets: ["latin"],
+const barlowCondensed = Barlow_Condensed({
+      variable: "--font-barlow-condensed",
+      weight: ["400"],
 });
 
 export const metadata = {
@@ -22,9 +22,9 @@ const RootLayout = ({ children }) => {
       return (
             <html
                   lang="en"
-                  className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+                  className={`${bellefair.variable} ${barlowCondensed.variable} h-full antialiased`}
             >
-                  <body className="min-h-full flex flex-col">
+                  <body className="min-h-full flex flex-col body-text">
                         <Navbar />
                         {children}
                         <Footer />
