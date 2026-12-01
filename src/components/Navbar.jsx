@@ -11,7 +11,7 @@ import { Separator } from "@/components/ui/separator";
 const Navbar = () => {
       return (
             <header className="w-full fixed top-10 z-50">
-                  <NavigationMenu className="relative w-360 mx-auto nav-text flex items-center justify-between">
+                  <NavigationMenu className="w-360 mx-auto nav-text relative top-15 flex items-center justify-between">
                         <Link href="/">
                               <Image
                                     src="/assets/shared/logo.svg"
@@ -26,7 +26,7 @@ const Navbar = () => {
                         />
                         <NavigationMenuList
                               className={
-                                    "gap-12 bg-white/10 backdrop-blur-md py-9.5 px-30.75"
+                                    "absolute -top-12.25 -right-41.25 gap-12 bg-white/10 backdrop-blur-md py-9.5 pl-30.75 pr-41.25"
                               }
                         >
                               <NavigationMenuItem>
