@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const Destination = () => {
       return (
-            <main className="py-29.5 flex flex-col flex-1 items-start justify-center gap-10 bg-[url(/assets/destination/background-destination-desktop.jpg)] bg-cover bg-center bg-no-repeat">
+            <main className="py-29.5 flex flex-col flex-1 items-start justify-center gap-10 bg-[url(/assets/destination/background-destination-desktop.jpg)] bg-cover bg-center bg-no-repeat bg-fixed">
                   <div className="w-300 mx-auto mt-30">
                         <h1 className="heading-five space-x-4">
                               <span className="font-bold">01</span>
