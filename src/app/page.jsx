@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const Home = () => {
       return (
-            <main className="flex flex-row flex-1 items-center justify-center bg-[url(/assets/home/background-home-desktop.jpg)] bg-cover bg-center bg-no-repeat">
+            <main className="py-32.5 flex flex-row flex-1 items-center justify-center bg-[url(/assets/home/background-home-desktop.jpg)] bg-cover bg-center bg-no-repeat">
                   <div className="w-360 mx-auto mt-55 flex flex-row items-end justify-between">
                         <div>
                               <h1 className="heading-five">
