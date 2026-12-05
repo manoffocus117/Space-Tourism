@@ -18,15 +18,21 @@ const Technology = () => {
       };
       return (
             <main className="py-45 flex flex-col flex-1 items-start justify-center gap-10 bg-[url(/assets/technology/background-technology-desktop.jpg)] bg-cover bg-center bg-no-repeat bg-fixed">
-                  <div className="w-300 mx-auto">
+                  <div className="w-7xl mx-auto">
+                        <h1 className="heading-five space-x-3">
+                              <span>03</span>
+                              <span className="text-white">
+                                    SPACE LAUNCH 101
+                              </span>
+                        </h1>
                         <Swiper
                               pagination={pagination}
                               modules={[Pagination]}
-                              className="w-full h-fit my-25"
+                              className="technology-swiper w-full h-fit my-25 p-5"
                         >
                               {/* slider 1 */}
                               <SwiperSlide className="flex! items-center! justify-between!">
-                                    <div>
+                                    <div className="ml-40">
                                           <h2 className="body-text">
                                                 THE TERMINOLOGY…
                                           </h2>
@@ -47,7 +53,7 @@ const Technology = () => {
                                                 launch pad!
                                           </p>
                                     </div>
-                                    <figure className="w-[500px] h-[527px]">
+                                    <figure className="w-125 h-131.75">
                                           <Image
                                                 src={
                                                       "/assets/technology/image-launch-vehicle-portrait.jpg"
@@ -61,7 +67,7 @@ const Technology = () => {
                               </SwiperSlide>
                               {/* slider 2 */}
                               <SwiperSlide className="flex! items-center! justify-between!">
-                                    <div>
+                                    <div className="ml-40">
                                           <h2 className="body-text">
                                                 THE TERMINOLOGY…
                                           </h2>
@@ -80,7 +86,7 @@ const Technology = () => {
                                                 the Earth’s rotation for launch.
                                           </p>
                                     </div>
-                                    <figure className="w-[500px] h-[527px]">
+                                    <figure className="w-125 h-131.75">
                                           <Image
                                                 src={
                                                       "/assets/technology/image-spaceport-portrait.jpg"
@@ -92,8 +98,9 @@ const Technology = () => {
                                           />
                                     </figure>
                               </SwiperSlide>
+                              {/* slider 3 */}
                               <SwiperSlide className="flex! items-center! justify-between!">
-                                    <div>
+                                    <div className="ml-40">
                                           <h2 className="body-text">
                                                 THE TERMINOLOGY…
                                           </h2>
@@ -113,7 +120,7 @@ const Technology = () => {
                                                 to keep you entertained.
                                           </p>
                                     </div>
-                                    <figure className="w-[500px] h-[527px]">
+                                    <figure className="w-125 h-131.75">
                                           <Image
                                                 src={
                                                       "/assets/technology/image-space-capsule-portrait.jpg"
